@@ -193,5 +193,5 @@ mise run check         # test + lint + build
 ```
 
 Tests never touch `$HOME` or `~/dotfiles`. The stow parity suite runs when
-`stow --version` is 2.4.1 and skips otherwise. See `CLAUDE.md` for the
+`stow --version` is 2.4.1 and skips otherwise. See `AGENTS.md` for the
 workflow and release mechanics.

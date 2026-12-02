@@ -97,7 +97,7 @@ refactor - follows the same workflow. No shortcuts for "small" fixes:
    first). A background `Bash` poll loop (`run_in_background`, `sleep 90`)
    works; a sub-agent poller bails early. Skill changes ship via
    `skills update`; confirm the expected text is in the installed skill.
-9. Retrospective: update CLAUDE.md with anything learned that would help a
+9. Retrospective: update AGENTS.md with anything learned that would help a
    future session.
 10. Move on to the next feature.
 
@@ -119,7 +119,7 @@ front so it starts cold without re-discovery.
 ## Bug reports and todos
 
 `bugs/` and `todo/` are ignored scratch space holding work orders, not
-artifacts. Delete the file when the work lands - findings belong in CLAUDE.md,
+artifacts. Delete the file when the work lands - findings belong in AGENTS.md,
 SPEC.md, and the commit body. `todo/README.md` describes the house style.
 
 - `bugs/` - something is broken now. Verify, fix, delete.

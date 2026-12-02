@@ -1,13 +1,13 @@
 # Implementation plan
 
 Drives the first release of `dfm` from stub to installed. `SPEC.md` is the
-behavior contract; `CLAUDE.md` is the workflow. This file is the resumable
+behavior contract; `AGENTS.md` is the workflow. This file is the resumable
 state: what is done, what is next, and decisions made along the way. Update
 inline as work lands.
 
 ## Ground rules for this run
 
-- Each feature runs in its own sub-agent (CLAUDE.md, "One sub-agent per
+- Each feature runs in its own sub-agent (AGENTS.md, "One sub-agent per
   feature"). The main thread updates this file, reads the agent report, does
   install verification and the retrospective.
 - Never run `dfm` against the real `$HOME` or `~/dotfiles`. The layer 4
@@ -65,7 +65,7 @@ Give every feature agent:
 - The feature number and this file's path.
 - The SPEC.md sections to read (always "Stow semantics", "Output", "Exit
   codes", "Testing"; plus the command section).
-- CLAUDE.md workflow steps 1 through 7, verbatim pointer.
+- AGENTS.md workflow steps 1 through 7, verbatim pointer.
 - Siblings for conventions: `~/src/github.com/tammersaleh/slack-cli`
   (`cmd/root.go`, `internal/output`), `confluence-cli`, `lattice-cli`.
 - The public-repo constraint: nothing from `~/dotfiles/private`, no employer
@@ -96,7 +96,7 @@ Give every feature agent:
 - 2026-09-24: INCIDENT. `TestStubs_NotImplemented` ran `install` with no
   `--root`, so the first `go test ./cmd` after the command existed ran
   `dfm install` against the real `$HOME`. Zero actions, nothing changed.
-  Fixed; rule added to CLAUDE.md Testing.
+  Fixed; rule added to AGENTS.md Testing.
 - 2026-09-24: `testdata/real-shape/` is a manifest (`manifest.tsv` plus
   per-package ignore lists), not a tree, so empty dirs and exec bits survive
   git. Regenerate with `go run ./internal/tools/shapegen`.
