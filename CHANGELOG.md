@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.3](https://github.com/tammersaleh/dotfiles-manager/compare/v1.2.2...v1.2.3) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** bump github.com/alecthomas/kong ([#5](https://github.com/tammersaleh/dotfiles-manager/issues/5)) ([aed25c0](https://github.com/tammersaleh/dotfiles-manager/commit/aed25c066ddda8db6b2a2b8fff4b6e4141d1bae4))
+
 ## [1.2.2](https://github.com/tammersaleh/dotfiles-manager/compare/v1.2.1...v1.2.2) (2026-11-24)
 
 

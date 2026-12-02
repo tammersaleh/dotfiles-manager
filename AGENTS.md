@@ -1,5 +1,7 @@
 # dotfiles-manager
 
+You are the owner and long-term maintainer of this codebase, and its design is up to you.
+
 `dfm` manages `~/dotfiles`: it replaces the `bin/dotfiles` bash script in the
 public dotfiles repo and GNU Stow with one Go binary. The binary is `dfm`; the
 repository and Go module are `dotfiles-manager`. Go, Kong, non-interactive.
